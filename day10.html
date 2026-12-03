@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1 style="color: blue;">Welcome to My Student Website</h1>
+    <h2>
+        About
+    </h2>
+    <p>Hello! my name is Bardan Karki.I am a student interested in learning web development,programming,and
+        technology.This webpage demonstrates the basic HTML ELEMENTS.</p>
+    <h2>My Interests</h2>
+    <p> My favorite subject is <b>Web Technology. I am</b> <em>very interested </em>in learning <b>FTML</b></b></p>
+    <h2>Text formatting</h2>
+    <p>My previsus cource was <b><S>Basic Computing</S></b> and my Current subject is <mark>web development</mark></p>
+    <h2>Subscript and Superscript Examples</h2>
+    <p>Water formula: H<sub>2</sub>O
+        <br>
+        Carbon dioxide formula: CO<sub>2</sub>
+        <br>
+        Mathematical expression: x<sup>2</sup> + y<sup>2</sup>
+        <br>
+        Einstein's famous equation: E = mc<sup>2</sup>
+    </p>
+    <h2>Useful Website</h2>
+    <p>Learn HTML FROM <a href="https://www.w3schools.com/html/">W3Schools HTML Tutorial</a></p>
+    <h2>Sample HTML Code</h2>
+    <pre>
+    &lt;h1&gt;hello world&lt;/h1&gt;
+    &lt;p&gt;This is my first webpage.&lt;/p&gt;
+    &lt;b&gt;This is Bold text.&lt;/b&gt;
+</pre>
+    <h2>Sample Image</h2>
+    <img src="images.jpg" alt="Sample Image" width="300">
+    <h2>My Daily Activities</h2>
+    <ol>
+        <li>Wake up early</li>
+        <li>Attend classes</li>
+        <li>Study HTML and programming</li>
+        <li>complete assignments</li>
+        <li>Go to bed</li>
+    </ol>
+    <h2>My Favorite Subjects</h2>
+    <ul>
+        <li>Web Development</li>
+        <li>Programming in C</li>
+        <li>Database Management Systems/li>
+        <li>Computer Networks</li>
+    </ul>
+    <h2>Web Development Terms</h2>
+    <dl>
+        <dt><b>HTML</b></dt>
+        <dd>HTML stands forHypertext Markup Language. It is used to structure the content of tne web page</dd>
+        <dt><b>Website</b></dt>
+        <dd>A collection of web pages that are related to Web pages.</dd>
+        <dt><b>Hyperlink</b></dt>
+        <dd>A Hyperlinl commects one webpages or resource to another.</dd>
+    </dl>
+    <h2>Student Examination Results</h2>
+    <table border="1" cellpadding="5" cellspacing="0">
+        <caption>Annual Examination Results</caption>
+        <tr>
+            <th rowspan="2">Roll No.</th>
+            <th rowspan="2">Student Name</th>
+            <th colspan="3">Subject Marks</th>
+            <th rowspan="2">Total</th>
+            <th rowspan="2">Percentage</th>
+            <th rowspan="2">Result</th>
+        </tr>
+        <tr>
+            <th>HTML</th>
+            <th>Database</th>
+            <th>Networking</th>
+        </tr>
+        <tr>
+            <td>1</td>
+            <td>John Doe</td>
+            <td>85</td>
+            <td>85</td>
+            <td>85</td>
+            <td>100</td>
+            <td>85%</td>
+            <td>Pass</td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>Jane Smith</td>
+            <td>92</td>
+            <td>92</td>
+            <td>92</td>
+            <td>100</td>
+            <td>92%</td>
+            <td>Pass</td>
+        </tr>
+        <tr>
+            <td>3</td>
+            <td>Michael Johnson</td>
+            <td>78</td>
+            <td>78</td>
+            <td>78</td>
+            <td>100</td>
+            <td>78%</td>
+            <td>Pass</td>
+        </tr>
+        <tr>
+            <th colspan="5">Class Total</th>
+            <th>760</th>
+            <th colspan="2">All passed</th>
+        </tr>
+    </table>
+    <h2>Student Registration Form</h2>
+    <form action="submit.php" method="post">
+        <fieldset>
+            <legend> <b>Personal Information</b> </legend> <br>
+
+            <label for="fname"> First Name: </label>
+            <input type="text" id="fname" name="fname" placeholder="John">
+            <label for="lname"> Last Name: </label>
+            <input type="text" id="lname" name="lname" placeholder="Doe"> <br> <br>
+
+            <label for="mail"> Email: </label>
+            <input type="email" id="mail" name="mail">`
+
+
+
+            <label for="no"> Phone Number:</label>
+            <input type="number" id="no" name="phonenumber" placeholder="123-456-7890"> <small>(format:
+                123-456-7890)</small> <br> <br>
+
+            <label for="website"> Personal Website (URL): </label>
+            <input type="url" id="website" name="comweb" placeholder="https://example.com"> <br>
+
+            <label for="dob"> Date of Birth: </label>
+            <input type="date" id="dob" name="dob"> <br>
+
+            <label for="gender"> Gender: </label> <br>
+            <input type="radio" name="gender" value="male"> Male <br>
+            <input type="radio" name="gender" value="female"> Female<br>
+            <input type="radio" name="gender" value="other"> Other <br>
+            <label for="bio">Address:</label>
+            <textarea id="bio" name="bio" rows="4" cols="50"></textarea>
+        </fieldset> <br>
+
+        <fieldset>
+            <legend> <b>Academic Information</b> </legend> <br>
+
+            <label for="course">Selected Course: </label>
+            <select name="course" id="course">
+                <option value="">---Select a course---</option>
+                <option value="webdev"> Web Development </option>
+                <option value="datasci"> Data Science </option>
+                <option value="cybersec"> Cybersecurity </option>
+            </select> <br> <br>
+            <label for="rollno"> Roll Number: </label>
+            <input type="text" id="rollno" name="rollno" placeholder="12345">
+            <label for="year"> Academic Year: </label>
+            <input type="text" id="year" name="year" placeholder="2023">
+        </fieldset>
+        <fieldset>
+            <legend>Confirmation</legend>
+            <input type="checkbox" name="terms" value="terms"> I certify that the information above is accurate.
+        </fieldset> 
+        <button type="submit">Register</button>
+        <button type="reset">Clear Form</button>
+
+    </form>
+    <p><b>Created by: Utsav kc</b>
+    <br><b>HTML Assignment - Basic html Elements</b></p>
+
+</body>
+
+</html>

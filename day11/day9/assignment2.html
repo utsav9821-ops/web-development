@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment</title>
+</head>
+
+<body>
+    <form action="">
+        <h1> Global Member Enrollment</h1>
+        <p> Please complete all sections. Use the sliders and dropdowns to specify your preferences.</p>
+        <hr>
+
+        <fieldset>
+            <legend> <b>Account Specifications</b> </legend> <br>
+
+            <label for="member"> Select Membership Level: </label>
+            <select name="member" id="level" >
+                <option value="">---Select a plan---</option>
+
+                <optgroup label="Individual Plans">
+                    <option value="basic"> Basic(free) </option>
+                    <option value="pro"> Pro($9/mo) </option>
+                    <option value="ultra"> Ultra(Ultra$19/mo) </option>
+                </optgroup>
+
+                <optgroup label="Corporate plans">
+                    <option value="startup"> Startup (5-10 users)</option>
+                    <option value="enterprise"> Enterprise (Unlimited)</option>
+                </optgroup>
+            </select>
+        </fieldset> <br>
+
+        <fieldset>
+            <legend> <b>Communication & Privacy </b> </legend> <br>
+
+            <label for="contact"> How should we contact you?</label> <br> <br>
+            <input checked type="radio" name="contact" value="Email"> Email Only <br>
+            <input type="radio" name="contact" value="Sms"> Sms/Text Message <br>
+            <input type="radio" name="contact" value="contact"> Do Not Contact <br> <br>
+
+            <label for="subscription"> Subscription topics (Choose all that apply) </label> <br> <br>
+            <input type="checkbox" value="newspaper">Weekly Newspaper <br>
+            <input type="checkbox" value="offers"> Security Offers <br>
+            <input type="checkbox" value="poffer"> Promotional Offers <br>
+
+        </fieldset>
+
+        <fieldset>
+            <legend>Technical Profile</legend>
+            <label> Self-Assessed Skill Level(1-10): </label> <br>
+            Biggner <input type="range" name="skill" min="1" max="10" value="2"> Expert <br>
+            <br>
+            <label>Expected Monthly Data Usage (GB):</label> <br>
+            <input type="range" min="1" max="1000" step="10" value="500"> (0GB to 1000GB) <br>
+        </fieldset>
+
+        <fieldset>
+            <legend><b>Additional Information</b></legend>
+            <label for="color">Profile Theme Colour:</label>
+            <input type="color" id="color" name="themeColor" value="#59ff00">
+            <label for="bio">Profile Biography:</label> <br>
+            <textarea id="bio" name="bio" rows="4" cols="50"></textarea> <br>
+            <label for="date">Requested Start Date:</label> <br>
+            <input type="date" id="date" name="startDate">
+        </fieldset> 
+         <input type="checkbox" name="terms" value="terms"> I certify that the information above is accurate.<br> <br>
+         <button type="submit">Complete Registration</button>
+         <button type="reset">Reset All Form</button>
+    </form>
+
+</body>
+
+</html>

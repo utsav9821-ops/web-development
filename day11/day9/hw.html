@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Assignment 8 </title>
+</head>
+
+<body>
+
+    <h1> Event Organizer Portal: Master Registration </h1>
+    <p> Please fill out all sections to register as an offical event partner. </p>
+
+    <form action="">
+        <fieldset>
+            <legend> <b> Step 1: Primary Contact Details </b> </legend>
+
+            <label for="fname"> First Name: </label>
+            <input type="text" id="fname" name="fname" placeholder="John">
+            <label for="lname"> Last Name: </label>
+            <input type="text" id="lname" name="lname" placeholder="Doe"> <br> <br>
+
+            <label for="mail"> Work Email: </label>
+            <input type="email" id="mail" name="mail">
+
+            <label for="no"> Phone Number:</label>
+            <input type="number" id="no" name="phonenumber" placeholder="123-456-7890"> <small>(format: 123-456-7890)</small> <br> <br>
+
+            <label for="website"> Company Website (URL): </label>
+            <input type="url" id="website" name="comweb" placeholder="https://example.com"> <br>
+        </fieldset> <br>
+
+        <fieldset>
+            <legend> <b> Step 2: Event Logistics </b> </legend> <br>
+
+            <label for="tcity"> Target City: </label>
+            <input type="text" id="tcity" name="targetcity" placeholder="Select or type...">
+
+            <label for="pdate"> Proposed Date:</label>
+            <input type="date" id="pdate">
+
+            <label for="ptime"> Preferred Start Time:</label>
+            <input type="time" id="ptime"> <br> <br>
+
+            <label for="enumber"> Expected Duration (1-12 hours): </label>
+            <input type="number" id="enumber" min="1" max="12">
+
+            <label for="staff"> Staff Size: </label>
+            <input type="range" id="staff">
+
+            </select>
+        </fieldset> <br>
+
+
+        <fieldset>
+            <legend> <b>Step 3: Services & Branding</b> </legend> <br>
+
+            <label for="service"> Service Category: </label>
+            <select name="service" id="service">
+
+                <option value="">--Please Choose an Option-- </option>
+
+                <optgroup label="Catering">
+                    <option value="fbuffet"> Full Buffet </option>
+                    <option value="lsnacks"> Light Snacks </option>
+                    <option value="bonly"> Beverage Only </option>
+                </optgroup>
+
+                <optgroup label="Technical">
+                    <option value="audio"> Audio/Visual </option>
+                    <option value="stage"> Stage Lighting </option>
+                    <option value="speed"> High-Speed Internet </option>
+                </optgroup>
+            </select> <br> <br>
+
+            <label for="eprovided"> Equipment Provided: </label> <br>
+            <input type="checkbox" id="eprovided" value="table"> Tables & Chairs
+            <input type="checkbox" id="eprovided" value="ssystem"> Sound Systems
+            <input type="checkbox" id="eprovided" value="pgenerations"> Power Generators <br> <br>
+
+            <label for="bcolor"> Main Brand Color: </label>
+            <input type="color" id="bcolor">
+        </fieldset> <br>
+
+        <fieldset>
+            <legend> <b> Step 4: Verification & Final Notes </b> </legend> <br>
+
+            <label for="lbusiness"> Upload Business Licenses (Multiple files Allowed): <label> <br>
+                    <input type="file" id="lbusiness" name="businesslicenses"> <br> <br>
+
+                    <label for="srequirements"> Special Requirements / Security Notes: </label> <br>
+                    <textarea id="srequirements" rows="4" cols="50" placeholder="Enter any specific details here...."> </textarea> <br> <br>
+
+
+                    <input type="checkbox"> I certify that all provided information is accurate.
+
+        </fieldset> <br>
+
+        <button type="reset"> Reset form </button>
+        <button type="submit"> Submit Registration </button>
+
+    </form>
+
+
+</body>
+
+</html>
